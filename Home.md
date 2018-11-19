@@ -16,4 +16,4 @@ Welcome to the ADA Infrastructure wiki!
 4. Fidus Writer 'test publication' document export and reading from MySQL to Mongo DB (WP01)
 4. Fidus Writer Docker testing / improvement, QA validation, and ADA_infra integration (WP01)
 5. Fidus Writer successful integration on ADA_infra for GCP with a FQDN and full documentation for public replication (WP01)
-Done### 
+### Done
