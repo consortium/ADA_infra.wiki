@@ -23,10 +23,10 @@ Welcome to the ADA Infrastructure wiki!
 ### WP01
 
 This is our initial testing of three parts: 
-a) Fidus Writer manual install, 
-b) Fidus Writer functionality, 
-c) exporting and reading Fidus Writer data into a DB such as Mongo DB, 
-d) automated deployment of Fidus Writer to GCP as a Docker image using ADA_infra. 
+a. Fidus Writer manual install, 
+b. Fidus Writer functionality, 
+c. exporting and reading Fidus Writer data into a DB such as Mongo DB, 
+d. automated deployment of Fidus Writer to GCP as a Docker image using ADA_infra. 
 
 A full report will be published of this phase.
 
