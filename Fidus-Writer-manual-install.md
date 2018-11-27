@@ -16,3 +16,8 @@ https://github.com/fiduswriter/fiduswriter/wiki
 1. Keep protocol log of notes on FW instructions on ADA; wiki and Gitter
 1. Feedback changes to FW Wiki instructions
 
+## Testing and log
+
+### Test 1: @fawad on local Ubuntu
+
+### Test 2: @fawad on TIB DEV server
