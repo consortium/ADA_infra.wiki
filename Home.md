@@ -10,7 +10,7 @@ Welcome to the ADA Infrastructure wiki!
 ## Work log
 
 ### To do
-1. [ADA_infra testing](ADA_infra testing): duplication and documentation by TIB of ADA_infra as of 19.11.2018 (WP01)
+1. ADA_infra testing: duplication and documentation by TIB of ADA_infra as of 19.11.2018 (WP01)
 2. Fidus Writer manual install on TIB dev server and documentation to Fidus Writer > 19.11.2018 (WP01)
 3. Fidus Writer functionality testing with 'test publication', with full published report on test > 19.11.2018 (WP01)
 4. Fidus Writer 'test publication' document export and reading from MySQL to Mongo DB (WP01)
