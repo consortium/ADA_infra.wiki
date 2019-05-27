@@ -9,10 +9,13 @@ Information on how to do document styling in Fidus Writer
 * Do the tests here https://f1-test.consortium.io/
 * Document the process in the Wiki
 * Learn about paginated CSS https://vivliostyle.org/ https://drafts.csswg.org/css-page-3/ https://vivliostyle.org/docs/
+* Pages media CSS https://www.print-css.rocks/
 
 ## Objectives
 
 Only do this on the test site, NOT the live. https://f1-test.consortium.io/
+
+Write all notes in this page.
 
 ### stage 1: basic styling functions
 
@@ -29,3 +32,9 @@ Only do this on the test site, NOT the live. https://f1-test.consortium.io/
 ### Stage 3: make a Fidus Writer manual
 
 1. We'll author and package a manual for installing and using Fidus Writer
+
+
+***
+
+# Notes
+
