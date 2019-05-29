@@ -38,3 +38,9 @@ Write all notes in this page.
 
 # Notes
 
+## Styles from the Open Science Handbook
+
+https://book.fosteropenscience.eu/en/
+
+h2 font-size: 1.75em; font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; margin-top: 1.275em; margin-bottom: .85em; font-weight: 700; page-break-after: avoid; orphans: 3; widows: 3;
+
