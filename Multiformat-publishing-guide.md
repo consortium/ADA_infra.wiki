@@ -1,0 +1,44 @@
+# Formats
+
+All formats need to be PRO (Publication Ready Outputs) meaning reaching quality level ready for publishing.
+
+## Reading
+
+- Mobile first web
+- CSS Typesetting
+- Screen PDF
+- Print PDF
+- ebook
+
+## Standards - de facto / de jour (standard / non-standard)
+
+- Source
+- Master
+- Archive
+- Multiverse
+ - Markdown
+
+### ebook
+
+#### ebook benchmarks
+
+Looking for file copies of high quality ebooks to be able to examine to understand workings.
+
+Benchmark books: Mikrotext, EElectric, etc.:
+
+1. Mikrotext: My name is Bino Byansi Byakueleka - file 
+1. EElectric - 
+1. DOAB - 
+1. Openbook - 
+1. UCL Press - 
+1. ???
+
+### Up-to-date ebook production guide
+
+Looking for a guide to high quality ebook and EPUB 3.0 production and building.
+
+The thinking on ebooks is that there are three types (2020): 
+
+a. EPUB 3.0 based with some compliance to W3C; 
+b. Off Piste using a Chrome browser on ereader to render anything that will render in Chrome, and;
+c. Kindle and kf8 
