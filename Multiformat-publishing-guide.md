@@ -35,8 +35,8 @@ Benchmark books: Mikrotext, eeclectic.de, etc.:
 1. [eeclectic.de](https://eeclectic.de/) - [Wiedersehen in TUNIX! Ein Handbuch zur Berliner Projektekultur](https://eeclectic.de/produkt/wiedersehen-in-tunix/) - file
 1. DOAB - found this via DOAB, should do the trick [Ebooks in education](https://www.ubiquitypress.com/site/books/10.5334/bal/) from Ubiquity at no cost - EPUB and AZW
 1. Open Book Publishers - [Non-Communicable Disease Prevention: Best Buys, Wasted Buys and Contestable Buys](https://www.openbookpublishers.com/product/1113) technical publication to test tables, citations etc. - file EPUB AZW . nice FOSS software too :-) https://github.com/OpenBookPublishers
-1. UCL Press - 
-1. Verso - 
+1. UCL Press - [Karl Popper, Science and Enlightenment](https://www.uclpress.co.uk/collections/science/products/88289) funny, have ISBNs reserved for ebook, but no ebook available via site 978–1–787350–38–0 - doesn't look like UCL Press do ebooks. Will ask.
+1. Verso - [Marxism and the Philosophy of Science](https://www.versobooks.com/books/2565-marxism-and-the-philosophy-of-science) - A Critical History by Helena Sheehan (just because its such a good book and left my last copy in Madrid and with lockdown I'm not going to get that back anytime soon) - EPUB AZW
 
 ### Up-to-date ebook production guide
 
