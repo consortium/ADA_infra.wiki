@@ -18,16 +18,21 @@ All formats need to be PRO (Publication Ready Outputs) meaning reaching quality 
 - Multiverse
  - Markdown
 
+## Target channels
+
+ - Amazon Kindle
+ - Spark Ingram
+
 ### ebook
 
 #### ebook benchmarks
 
 Looking for file copies of high quality ebooks to be able to examine to understand workings.
 
-Benchmark books: Mikrotext, EElectric, etc.:
+Benchmark books: Mikrotext, eeclectic.de, etc.:
 
 1. Mikrotext: [My name is Bino Byansi Byakueleka](https://mikrotext.de/book/patras-bwansi-lydia-ziemke-my-name-is-bino-byansi-byakuleka-double-essay/?attribute_pa_media=e-book&attribute_pa_media-type=epub) - file 
-1. EElectric - 
+1. eeclectic.de - 
 1. DOAB - 
 1. Openbook - 
 1. UCL Press - 
