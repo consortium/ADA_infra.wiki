@@ -32,7 +32,7 @@ Looking for file copies of high quality ebooks to be able to examine to understa
 Benchmark books: Mikrotext, eeclectic.de, etc.:
 
 1. Mikrotext: [My name is Bino Byansi Byakueleka](https://mikrotext.de/book/patras-bwansi-lydia-ziemke-my-name-is-bino-byansi-byakuleka-double-essay/?attribute_pa_media=e-book&attribute_pa_media-type=epub) - file 
-1. eeclectic.de - 
+1. [eeclectic.de](https://eeclectic.de/) - 
 1. DOAB - 
 1. Openbook - 
 1. UCL Press - 
