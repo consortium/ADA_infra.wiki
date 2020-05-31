@@ -49,3 +49,7 @@ The thinking on ebooks is that there are three types (2020):
 a. EPUB 3.0 based with some compliance to W3C; 
 b. Off Piste using a Chrome browser on ereader to render anything that will render in Chrome, and;
 c. Kindle and kf8 
+
+## Browser reading ebook technology
+
+EPUB.js + Hypothesis Reader - https://github.com/futurepress/hypothesis-reader example https://www.ubiquitypress.com/site/books/10.5334/bal/read/?loc=Text%2Fcover.xhtml 
