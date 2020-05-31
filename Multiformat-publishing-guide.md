@@ -42,6 +42,8 @@ Benchmark books: Mikrotext, eeclectic.de, etc.:
 
 Looking for a guide to high quality ebook and EPUB 3.0 production and building.
 
+ - Blitz - https://friendsofepub.github.io/Blitz/
+
 The thinking on ebooks is that there are three types (2020): 
 
 a. EPUB 3.0 based with some compliance to W3C; 
